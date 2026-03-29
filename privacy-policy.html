@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Article Saver — Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, 'Segoe UI', sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.7; }
+  h1 { font-size: 24px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 28px; }
+  .date { color: #888; font-size: 14px; margin-bottom: 24px; }
+  p { margin: 10px 0; }
+</style>
+</head>
+<body>
+<h1>Article Saver — Privacy Policy</h1>
+<div class="date">Last updated: 29 March 2026</div>
+
+<h2>What data does Article Saver collect?</h2>
+<p>Article Saver does not collect, store, or transmit any personal data. All article processing (extraction, DOCX generation, PDF generation) happens locally in your browser.</p>
+
+<h2>Telegram integration</h2>
+<p>If you enable the "Send to Telegram" feature and provide your Chat ID, the extension sends the generated DOCX and PDF files to the Telegram Bot API through a secure proxy server. The proxy does not log, store, or inspect the content of your files or your Chat ID. Files are forwarded to Telegram and immediately discarded.</p>
+
+<h2>What permissions does the extension use?</h2>
+<p><strong>activeTab</strong> — To read the content of the current tab when you click "Save Article". Only activates on click, never in the background.</p>
+<p><strong>scripting</strong> — To inject the article extraction script into the current page.</p>
+<p><strong>storage</strong> — To save your formatting preferences (font, size, page format) locally in Chrome. This data never leaves your browser.</p>
+
+<h2>Third-party services</h2>
+<p>The only external service the extension communicates with is the Telegram Bot API (via a Cloudflare Workers proxy) when you choose to send files to Telegram. No analytics, tracking, or advertising services are used.</p>
+
+<h2>Data retention</h2>
+<p>No data is retained. Article content is processed in memory and discarded after the files are generated and optionally sent to Telegram.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted at this URL with a new "Last updated" date.</p>
+
+<h2>Contact</h2>
+<p>For questions about this privacy policy, contact via Telegram: @victoria25ua</p>
+</body>
+</html>
